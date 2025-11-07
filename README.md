@@ -1,5 +1,11 @@
 # React-shop-cloudfront
 
+This is the Lucino Calderon task 2. Please take a look...
+
+CloudFront App URL: https://v1ewlaawe1snlf.cloudfront.net
+
+S3 buckep app URL: http://myshop-lucinocalderon.s3-website.us-south-1.amazonaws.com
+
 This is frontend starter project for nodejs-aws mentoring program. It uses the following technologies:
 
 - [Vite](https://vitejs.dev/) as a project bundler
